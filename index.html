@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ridhi & Ranvijay — A Royal Union</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@500;600&family=Tangerine:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Mukta:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--maroon-deep:#340814;
+--maroon:#5C0E1F;
+--maroon-light:#7A1729;
+--gold:#D4AF37;
+--gold-light:#F3DE9C;
+--purple:#33103F;
+--emerald:#0C6B4D;
+--ivory:#FBF1DD;
+--ivory-2:#F5E7C6;
+--ink:#2A1508;
+--slate:#8A6A48;
+--maxw:1100px;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--ivory);
+color:var(--ink);
+font-family:'Mukta',sans-serif;
+overflow-x:hidden;
+-webkit-font-smoothing:antialiased;
+}
+
+a{
+color:inherit;
+text-decoration:none;
+}
+
+.wrap{
+max-width:var(--maxw);
+margin:auto;
+padding:0 28px;
+}
+
+h1,h2,h3{
+font-family:'Cinzel Decorative',serif;
+}
+
+.script{
+font-family:'Tangerine',cursive;
+}
+
+.cinzel{
+font-family:'Cinzel',serif;
+}
+
+.serif{
+font-family:'Cormorant Garamond',serif;
+}
+
+/* Curtain */
+
+.curtain{
+position:fixed;
+inset:0;
+display:flex;
+z-index:999;
+}
+
+.panel{
+flex:1;
+background:
+repeating-linear-gradient(90deg,rgba(212,175,55,.1) 0 2px,transparent 2px 26px),
+radial-gradient(circle,var(--maroon-light),var(--maroon-deep));
+animation:openCurtain 1.4s forwards;
+animation-delay:1.5s;
+}
+
+.panel.left{
+animation-name:openLeft;
+}
+
+.panel.right{
+animation-name:openRight;
+}
+
+@keyframes openLeft{
+to{
+transform:translateX(-100%);
+}
+}
+
+@keyframes openRight{
+to{
+transform:translateX(100%);
+}
+}
+
+.hero{
+position:relative;
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:120px 24px;
+background:radial-gradient(circle at top,var(--maroon-light),var(--maroon-deep));
+color:white;
+}
+
+.names{
+font-size:90px;
+background:linear-gradient(90deg,var(--gold),white,var(--gold));
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.btn{
+padding:12px 25px;
+border:1px solid var(--gold);
+background:linear-gradient(var(--gold-light),var(--gold));
+color:#340814;
+cursor:pointer;
+display:inline-block;
+margin-top:35px;
+}
+
+section{
+padding:90px 0;
+}
+
+.section-head{
+text-align:center;
+margin-bottom:60px;
+}
+
+.events{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:1px;
+background:var(--gold);
+}
+
+.event{
+background:white;
+padding:35px;
+text-align:center;
+}
